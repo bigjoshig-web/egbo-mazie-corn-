@@ -1,0 +1,1450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>With God All Things Are Possible — Authentic Nigerian Egbo</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --cream: #FAF6EE;
+    --warm-white: #FDF9F3;
+    --corn-gold: #C8861A;
+    --corn-light: #E8A830;
+    --deep-brown: #2C1A0E;
+    --mid-brown: #5C3D1E;
+    --soft-brown: #8B5E3C;
+    --leaf-green: #3B5A2A;
+    --pale-gold: #F5E6C8;
+    --border: rgba(44,26,14,0.12);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--deep-brown);
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 1.2rem 4rem;
+    background: rgba(250,246,238,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--deep-brown);
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    max-width: 200px;
+    line-height: 1.2;
+  }
+  .nav-links { display: flex; gap: 2.5rem; list-style: none; }
+  .nav-links a {
+    font-size: 0.875rem;
+    font-weight: 400;
+    color: var(--mid-brown);
+    text-decoration: none;
+    letter-spacing: 0.03em;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--corn-gold); }
+  .nav-cta {
+    background: var(--deep-brown);
+    color: var(--cream) !important;
+    padding: 0.55rem 1.4rem;
+    border-radius: 100px;
+    font-size: 0.85rem !important;
+    transition: background 0.2s !important;
+  }
+  .nav-cta:hover { background: var(--corn-gold) !important; color: white !important; }
+
+  /* HAMBURGER */
+  .hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    z-index: 200;
+  }
+  .hamburger span {
+    display: block;
+    width: 24px; height: 2px;
+    background: var(--deep-brown);
+    border-radius: 2px;
+    transition: transform 0.3s, opacity 0.3s;
+  }
+  .hamburger.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .hamburger.active span:nth-child(2) { opacity: 0; }
+  .hamburger.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+  .mobile-menu {
+    display: none;
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(250,246,238,0.98);
+    backdrop-filter: blur(16px);
+    z-index: 150;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+  }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--deep-brown);
+    text-decoration: none;
+    padding: 0.8rem 2rem;
+    text-align: center;
+    width: 100%;
+    border-bottom: 1px solid var(--border);
+    transition: color 0.2s, background 0.2s;
+  }
+  .mobile-menu a:first-child { border-top: 1px solid var(--border); }
+  .mobile-menu a:hover { color: var(--corn-gold); background: var(--pale-gold); }
+  .mobile-menu .mobile-cta {
+    margin-top: 1.5rem;
+    background: var(--deep-brown);
+    color: var(--cream) !important;
+    border-radius: 100px;
+    padding: 0.9rem 2.5rem !important;
+    width: auto !important;
+    border: none !important;
+    font-size: 1rem !important;
+  }
+  .mobile-menu .mobile-cta:hover { background: var(--corn-gold) !important; }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 0 4rem;
+    padding-top: 80px;
+    gap: 4rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse at 70% 50%, rgba(200,134,26,0.08) 0%, transparent 60%);
+    pointer-events: none;
+  }
+  .hero-content { position: relative; }
+  .hero-badge {
+    display: inline-block;
+    background: var(--pale-gold);
+    color: var(--corn-gold);
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 0.4rem 1rem;
+    border-radius: 100px;
+    margin-bottom: 1.5rem;
+    border: 1px solid rgba(200,134,26,0.2);
+  }
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(3rem, 5vw, 4.5rem);
+    font-weight: 600;
+    line-height: 1.1;
+    color: var(--deep-brown);
+    margin-bottom: 1.5rem;
+  }
+  .hero h1 em {
+    font-style: italic;
+    color: var(--corn-gold);
+  }
+  .hero-desc {
+    font-size: 1.05rem;
+    color: var(--soft-brown);
+    max-width: 480px;
+    margin-bottom: 2.5rem;
+    font-weight: 300;
+    line-height: 1.8;
+  }
+  .hero-buttons { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .btn-primary {
+    background: var(--deep-brown);
+    color: var(--cream);
+    padding: 0.9rem 2rem;
+    border-radius: 100px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.15s;
+    display: inline-flex; align-items: center; gap: 0.5rem;
+  }
+  .btn-primary:hover { background: var(--corn-gold); transform: translateY(-1px); }
+  .btn-secondary {
+    background: transparent;
+    color: var(--deep-brown);
+    padding: 0.9rem 2rem;
+    border-radius: 100px;
+    border: 1.5px solid var(--border);
+    font-size: 0.9rem;
+    font-weight: 400;
+    text-decoration: none;
+    transition: border-color 0.2s, background 0.2s;
+  }
+  .btn-secondary:hover { border-color: var(--corn-gold); background: var(--pale-gold); }
+
+  .hero-visual {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .hero-circle {
+    width: 480px; height: 480px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #E8A830 0%, #C8861A 50%, #8B5E3C 100%);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .hero-circle-inner {
+    text-align: center;
+    color: white;
+  }
+  .hero-grain-emoji {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+  }
+  .hero-circle-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem;
+    font-style: italic;
+    opacity: 0.95;
+    line-height: 1.3;
+  }
+  .hero-circle-sub {
+    font-size: 0.85rem;
+    opacity: 0.75;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-top: 0.5rem;
+    font-weight: 300;
+  }
+  .floating-tag {
+    position: absolute;
+    background: var(--warm-white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 0.75rem 1.1rem;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--deep-brown);
+    box-shadow: 0 4px 20px rgba(44,26,14,0.08);
+  }
+  .tag-1 { top: 60px; left: -20px; }
+  .tag-2 { bottom: 80px; right: -10px; }
+  .tag-label { font-size: 0.7rem; color: var(--soft-brown); font-weight: 300; display: block; margin-bottom: 2px; }
+
+  /* STATS */
+  .stats-bar {
+    background: var(--deep-brown);
+    padding: 2rem 4rem;
+    display: flex;
+    gap: 0;
+  }
+  .stat-item {
+    flex: 1;
+    text-align: center;
+    padding: 0 2rem;
+    border-right: 1px solid rgba(250,246,238,0.1);
+  }
+  .stat-item:last-child { border-right: none; }
+  .stat-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: var(--corn-light);
+    display: block;
+  }
+  .stat-label {
+    font-size: 0.8rem;
+    color: rgba(250,246,238,0.6);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    font-weight: 300;
+  }
+
+  /* SECTIONS */
+  section { padding: 6rem 4rem; }
+
+  .section-badge {
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--corn-gold);
+    margin-bottom: 1rem;
+    display: block;
+  }
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    font-weight: 600;
+    color: var(--deep-brown);
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+  }
+  .section-desc {
+    font-size: 1rem;
+    color: var(--soft-brown);
+    line-height: 1.8;
+    font-weight: 300;
+    max-width: 560px;
+  }
+
+  /* ABOUT */
+  .about { background: var(--warm-white); }
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+  }
+  .about-visual {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+  .about-card {
+    background: var(--pale-gold);
+    border-radius: 20px;
+    padding: 1.5rem;
+    border: 1px solid rgba(200,134,26,0.15);
+  }
+  .about-card:nth-child(2) {
+    margin-top: 2rem;
+    background: var(--deep-brown);
+    color: var(--cream);
+  }
+  .about-card-icon { width: 36px; height: 36px; margin-bottom: 0.8rem; display: block; }
+  .location-icon { width: 32px; height: 32px; margin-bottom: 0.8rem; display: block; }
+  .about-card-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: inherit;
+  }
+  .about-card-text { font-size: 0.85rem; line-height: 1.7; color: var(--soft-brown); font-weight: 300; }
+  .about-card:nth-child(2) .about-card-text { color: rgba(250,246,238,0.7); }
+
+  /* WHY US */
+  .why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 3.5rem;
+  }
+  .why-card {
+    padding: 2rem;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    background: var(--warm-white);
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  .why-card:hover { border-color: var(--corn-gold); transform: translateY(-3px); }
+  .why-icon {
+    width: 48px; height: 48px;
+    background: var(--pale-gold);
+    border-radius: 14px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.4rem;
+    margin-bottom: 1.2rem;
+  }
+  .why-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 0.6rem;
+    color: var(--deep-brown);
+  }
+  .why-text { font-size: 0.9rem; color: var(--soft-brown); font-weight: 300; line-height: 1.7; }
+
+  /* HOW TO ORDER */
+  .order { background: var(--deep-brown); }
+  .order .section-title { color: var(--cream); }
+  .order .section-badge { color: var(--corn-light); }
+  .order-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+  }
+  .order-steps { margin-top: 2.5rem; }
+  .step {
+    display: flex;
+    gap: 1.2rem;
+    margin-bottom: 2rem;
+    align-items: flex-start;
+  }
+  .step-num {
+    width: 36px; height: 36px;
+    background: var(--corn-gold);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: white;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .step-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--cream);
+    margin-bottom: 0.3rem;
+  }
+  .step-text { font-size: 0.875rem; color: rgba(250,246,238,0.6); font-weight: 300; line-height: 1.7; }
+
+  .order-cta-box {
+    background: rgba(250,246,238,0.05);
+    border: 1px solid rgba(250,246,238,0.12);
+    border-radius: 24px;
+    padding: 2.5rem;
+    text-align: center;
+  }
+  .order-cta-box h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem;
+    color: var(--cream);
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+  }
+  .order-cta-box p {
+    font-size: 0.9rem;
+    color: rgba(250,246,238,0.6);
+    margin-bottom: 2rem;
+    font-weight: 300;
+  }
+  .whatsapp-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    background: #25D366;
+    color: white;
+    padding: 1rem 2.2rem;
+    border-radius: 100px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: transform 0.15s, filter 0.2s;
+    margin-bottom: 1rem;
+  }
+  .whatsapp-btn:hover { transform: translateY(-2px); filter: brightness(1.1); }
+  .whatsapp-icon { width: 20px; height: 20px; }
+  .order-note { font-size: 0.78rem; color: rgba(250,246,238,0.4); }
+  .divider {
+    width: 40px; height: 2px;
+    background: var(--corn-gold);
+    margin: 1.5rem 0;
+  }
+
+  /* LOCATIONS */
+  .locations { background: var(--cream); }
+  .locations-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 3rem;
+  }
+  .location-card {
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 1.5rem;
+    background: var(--warm-white);
+  }
+  .location-icon { font-size: 1.5rem; margin-bottom: 0.8rem; display: block; }
+  .location-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--deep-brown);
+    margin-bottom: 0.3rem;
+  }
+  .location-address { font-size: 0.85rem; color: var(--soft-brown); font-weight: 300; }
+
+  /* FOOTER */
+  footer {
+    background: #1A0F07;
+    padding: 3rem 4rem;
+    text-align: center;
+  }
+  .footer-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: var(--cream);
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+  .footer-tagline {
+    font-size: 0.85rem;
+    color: rgba(250,246,238,0.4);
+    font-weight: 300;
+    margin-bottom: 2rem;
+  }
+  .footer-links {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    margin-bottom: 2rem;
+    list-style: none;
+  }
+  .footer-links a {
+    font-size: 0.8rem;
+    color: rgba(250,246,238,0.4);
+    text-decoration: none;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    transition: color 0.2s;
+  }
+  .footer-links a:hover { color: var(--corn-light); }
+  .footer-copy {
+    font-size: 0.78rem;
+    color: rgba(250,246,238,0.25);
+    font-weight: 300;
+  }
+
+  /* MOBILE */
+  @media (max-width: 768px) {
+    nav { padding: 1rem 1.5rem; }
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+    .hero { grid-template-columns: 1fr; padding: 5rem 1.5rem 2rem; gap: 1.2rem; text-align: center; min-height: unset; }
+    .hero-visual { order: -1; }
+    .hero-circle { width: 200px; height: 200px; }
+    .hero-grain-emoji svg { width: 52px; height: 52px; }
+    .hero-circle-text { font-size: 1.2rem; }
+    .hero-circle-sub { font-size: 0.7rem; }
+    .hero h1 { font-size: 2.4rem; margin-bottom: 0.8rem; }
+    .hero-badge { margin-bottom: 0.8rem; }
+    .hero-desc { margin: 0 auto 1.5rem; font-size: 0.95rem; }
+    .hero-buttons { justify-content: center; gap: 0.8rem; }
+    .floating-tag { display: none; }
+    .stats-bar { padding: 1.2rem 1rem; flex-wrap: wrap; gap: 0; }
+    .stat-item { border-right: none; border-bottom: 1px solid rgba(250,246,238,0.1); padding: 0.6rem 0.5rem; flex: 0 0 50%; }
+    .stat-number { font-size: 1.8rem; }
+    section { padding: 3rem 1.5rem; }
+    .about-grid, .order-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .why-grid, .locations-grid, .pricing-grid { grid-template-columns: 1fr; }
+    .price-card.featured { transform: scale(1); }
+    div[style*="repeat(5,1fr)"] { grid-template-columns: 1fr 1fr !important; }
+    footer { padding: 2rem 1.5rem; }
+  }
+
+
+
+  /* PRICING */
+  .pricing { background: var(--warm-white); }
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 3.5rem;
+    align-items: start;
+  }
+  .price-card {
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 2rem;
+    background: var(--cream);
+    position: relative;
+    transition: transform 0.2s, border-color 0.2s;
+  }
+  .price-card:hover { transform: translateY(-4px); border-color: var(--corn-gold); }
+  .price-card.featured {
+    background: var(--deep-brown);
+    border-color: var(--deep-brown);
+    transform: scale(1.04);
+  }
+  .price-card.featured:hover { transform: scale(1.04) translateY(-4px); }
+  .featured-badge {
+    position: absolute;
+    top: -12px; left: 50%; transform: translateX(-50%);
+    background: var(--corn-gold);
+    color: white;
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.3rem 1rem;
+    border-radius: 100px;
+    white-space: nowrap;
+  }
+  .price-tier {
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--corn-gold);
+    margin-bottom: 0.5rem;
+  }
+  .price-card.featured .price-tier { color: var(--corn-light); }
+  .price-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--deep-brown);
+    margin-bottom: 0.3rem;
+  }
+  .price-card.featured .price-name { color: var(--cream); }
+  .price-desc { font-size: 0.82rem; color: var(--soft-brown); font-weight: 300; margin-bottom: 1.5rem; }
+  .price-card.featured .price-desc { color: rgba(250,246,238,0.55); }
+  .price-amount {
+    display: flex;
+    align-items: baseline;
+    gap: 0.3rem;
+    margin-bottom: 0.3rem;
+  }
+  .price-currency { font-size: 1rem; color: var(--corn-gold); font-weight: 500; }
+  .price-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem;
+    font-weight: 600;
+    color: var(--deep-brown);
+    line-height: 1;
+  }
+  .price-card.featured .price-number { color: var(--cream); }
+  .price-unit { font-size: 0.8rem; color: var(--soft-brown); font-weight: 300; }
+  .price-card.featured .price-unit { color: rgba(250,246,238,0.5); }
+  .price-note { font-size: 0.75rem; color: var(--corn-gold); margin-bottom: 1.5rem; font-style: italic; }
+  .price-divider { height: 1px; background: var(--border); margin: 1.2rem 0; }
+  .price-card.featured .price-divider { background: rgba(250,246,238,0.1); }
+  .price-includes { list-style: none; margin-bottom: 2rem; }
+  .price-includes li {
+    font-size: 0.875rem;
+    color: var(--soft-brown);
+    font-weight: 300;
+    padding: 0.4rem 0;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+  .price-card.featured .price-includes li { color: rgba(250,246,238,0.7); }
+  .price-includes li::before {
+    content: '';
+    width: 6px; height: 6px;
+    background: var(--corn-gold);
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  .price-btn {
+    display: block;
+    text-align: center;
+    padding: 0.85rem;
+    border-radius: 100px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.2s;
+    border: 1.5px solid var(--deep-brown);
+    color: var(--deep-brown);
+    background: transparent;
+  }
+  .price-btn:hover { background: var(--deep-brown); color: var(--cream); }
+  .price-card.featured .price-btn {
+    background: var(--corn-gold);
+    border-color: var(--corn-gold);
+    color: white;
+  }
+  .price-card.featured .price-btn:hover { filter: brightness(1.1); }
+  .pricing-note {
+    margin-top: 2rem;
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--soft-brown);
+    font-weight: 300;
+    font-style: italic;
+  }
+
+  @media (max-width: 768px) {
+    .pricing-grid { grid-template-columns: 1fr; }
+    .price-card.featured { transform: scale(1); }
+    .worldwide-banner { padding: 1rem 1.5rem; }
+  }
+
+  .five-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1rem;
+    margin-top: 3rem;
+  }
+  @media (max-width: 900px) {
+    .five-grid { grid-template-columns: repeat(2, 1fr); }
+    .five-grid .price-card:last-child { grid-column: span 2; max-width: 320px; margin: 0 auto; width: 100%; }
+  }
+  @media (max-width: 768px) {
+    .five-grid { grid-template-columns: 1fr 1fr; gap: 0.8rem; }
+    .five-grid .price-card:last-child { grid-column: span 2; max-width: 100%; }
+    .five-grid .price-card.featured { transform: scale(1); }
+    section[style*="padding:4rem"] { padding: 3rem 1.5rem !important; }
+    section[style*="padding:4rem"] > div[style*="grid-template-columns:repeat(4"] { grid-template-columns: 1fr 1fr !important; }
+  }
+
+  /* VIDEOS */
+  .videos { background: var(--deep-brown); }
+  .videos .section-title { color: var(--cream); }
+  .videos .section-badge { color: var(--corn-light); }
+  .videos .section-desc { color: rgba(250,246,238,0.6); }
+  .video-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 3rem; }
+  .video-card { border-radius: 20px; overflow: hidden; background: rgba(250,246,238,0.05); border: 1px solid rgba(250,246,238,0.1); }
+  .video-placeholder {
+    width: 100%; aspect-ratio: 16/9;
+    background: rgba(250,246,238,0.04);
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    gap: 1rem; position: relative; cursor: pointer;
+    border-bottom: 1px solid rgba(250,246,238,0.08);
+  }
+  .video-placeholder input[type=file] { display: none; }
+  .play-btn {
+    width: 56px; height: 56px;
+    background: var(--corn-gold);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    transition: transform 0.2s, filter 0.2s;
+  }
+  .video-placeholder:hover .play-btn { transform: scale(1.1); filter: brightness(1.1); }
+  .video-upload-label {
+    font-size: 0.8rem; color: rgba(250,246,238,0.4);
+    letter-spacing: 0.05em; text-align: center; padding: 0 1rem;
+  }
+  .video-info { padding: 1.2rem 1.5rem; }
+  .video-title { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-weight: 600; color: var(--cream); margin-bottom: 0.3rem; }
+  .video-desc { font-size: 0.82rem; color: rgba(250,246,238,0.5); font-weight: 300; line-height: 1.6; }
+  @media (max-width: 768px) { .video-grid { grid-template-columns: 1fr; } }
+
+  /* PRODUCT PHOTOS */
+  .photos { background: var(--cream); }
+  .photos-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 3rem; }
+  .photo-slot {
+    aspect-ratio: 1/1; border-radius: 16px;
+    background: var(--pale-gold);
+    border: 2px dashed rgba(200,134,26,0.3);
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    gap: 0.5rem; cursor: pointer;
+    transition: border-color 0.2s, background 0.2s;
+    overflow: hidden; position: relative;
+  }
+  .photo-slot:hover { border-color: var(--corn-gold); background: rgba(245,230,200,0.8); }
+  .photo-slot:first-child { grid-column: span 2; grid-row: span 2; border-radius: 20px; }
+  .photo-slot-text { font-size: 0.78rem; color: var(--soft-brown); font-weight: 300; text-align: center; }
+  @media (max-width: 768px) { .photos-grid { grid-template-columns: repeat(2, 1fr); } .photo-slot:first-child { grid-column: span 2; } }
+
+  /* REVIEWS */
+  .reviews { background: var(--warm-white); }
+  .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 3rem; }
+  .review-card { background: var(--cream); border: 1px solid var(--border); border-radius: 20px; padding: 1.5rem; transition: transform 0.2s; }
+  .review-card:hover { transform: translateY(-3px); }
+  .review-stars { display: flex; gap: 3px; margin-bottom: 1rem; }
+  .star { width: 16px; height: 16px; fill: var(--corn-gold); }
+  .review-text { font-size: 0.9rem; color: var(--mid-brown); font-weight: 300; line-height: 1.8; margin-bottom: 1.2rem; font-style: italic; }
+  .reviewer { display: flex; align-items: center; gap: 0.8rem; }
+  .reviewer-avatar { width: 38px; height: 38px; border-radius: 50%; background: var(--pale-gold); display: flex; align-items: center; justify-content: center; font-family: 'Cormorant Garamond', serif; font-size: 1rem; font-weight: 600; color: var(--corn-gold); flex-shrink: 0; }
+  .reviewer-name { font-size: 0.875rem; font-weight: 500; color: var(--deep-brown); }
+  .reviewer-location { font-size: 0.75rem; color: var(--soft-brown); font-weight: 300; }
+  @media (max-width: 768px) { .reviews-grid { grid-template-columns: 1fr; } }
+
+  /* FAQ */
+  .faq { background: var(--cream); }
+  .faq-list { margin-top: 3rem; max-width: 760px; }
+  .faq-item { border-bottom: 1px solid var(--border); }
+  .faq-question {
+    width: 100%; display: flex; justify-content: space-between; align-items: center;
+    padding: 1.2rem 0; background: none; border: none; cursor: pointer;
+    font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; font-weight: 600;
+    color: var(--deep-brown); text-align: left; gap: 1rem;
+  }
+  .faq-question:hover { color: var(--corn-gold); }
+  .faq-icon { width: 22px; height: 22px; flex-shrink: 0; transition: transform 0.3s; }
+  .faq-item.open .faq-icon { transform: rotate(45deg); }
+  .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.3s; }
+  .faq-item.open .faq-answer { max-height: 200px; padding-bottom: 1.2rem; }
+  .faq-answer p { font-size: 0.9rem; color: var(--soft-brown); font-weight: 300; line-height: 1.8; }
+
+  /* FLOATING WHATSAPP */
+  .float-wa {
+    position: fixed; bottom: 1.8rem; right: 1.8rem; z-index: 999;
+    width: 58px; height: 58px;
+    background: #25D366; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+    text-decoration: none;
+    transition: transform 0.2s, filter 0.2s;
+    animation: pulse-wa 2.5s ease-in-out infinite;
+  }
+  .float-wa:hover { transform: scale(1.1); filter: brightness(1.1); animation: none; }
+  @keyframes pulse-wa {
+    0%, 100% { box-shadow: 0 4px 20px rgba(37,211,102,0.4); }
+    50% { box-shadow: 0 4px 30px rgba(37,211,102,0.7); }
+  }
+
+  /* ANIMATIONS */
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+  .hero-circle { animation: float 6s ease-in-out infinite; }
+
+  .fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .fade-in.visible { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo" style="font-size:1rem;max-width:200px;line-height:1.2;">With God All Things Are Possible</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#videos">Videos</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#location">Find Us</a></li>
+    <li><a href="#order" class="nav-cta">Order Now</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#about" onclick="closeMenu()">About</a>
+  <a href="#why" onclick="closeMenu()">Why Us</a>
+  <a href="#videos" onclick="closeMenu()">Videos</a>
+  <a href="#pricing" onclick="closeMenu()">Pricing</a>
+  <a href="#reviews" onclick="closeMenu()">Reviews</a>
+  <a href="#faq" onclick="closeMenu()">FAQ</a>
+  <a href="#location" onclick="closeMenu()">Find Us</a>
+  <a href="#order" class="mobile-cta" onclick="closeMenu()">Order Now</a>
+</div>
+
+<!-- WORLDWIDE POPUP -->
+<div id="popup-overlay" style="position:fixed;inset:0;z-index:9999;background:rgba(44,26,14,0.75);display:flex;align-items:center;justify-content:center;padding:1.5rem;backdrop-filter:blur(6px);">
+  <div style="background:var(--warm-white);border-radius:28px;max-width:480px;width:100%;padding:2.5rem;text-align:center;position:relative;border:1px solid var(--border);">
+    <button onclick="document.getElementById('popup-overlay').style.display='none'" style="position:absolute;top:1rem;right:1rem;background:var(--pale-gold);border:none;width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;color:var(--mid-brown);display:flex;align-items:center;justify-content:center;line-height:1;">✕</button>
+    <div style="width:64px;height:64px;background:var(--leaf-green);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 1.2rem;"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+    <span style="font-size:0.72rem;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--leaf-green);display:block;margin-bottom:0.6rem;">Big News</span>
+    <h2 style="font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:600;color:var(--deep-brown);line-height:1.2;margin-bottom:1rem;">Worldwide Delivery<br><em style="color:var(--corn-gold);font-style:italic">Coming Very Soon!</em></h2>
+    <p style="font-size:0.9rem;color:var(--soft-brown);font-weight:300;line-height:1.8;margin-bottom:1.8rem;">We currently serve our local community — but very soon, authentic Egbo will be shipping to <strong>customers across the globe.</strong> Wherever you are, a taste of home is on its way to you.</p>
+    <a href="https://wa.me/23480660889334?text=Hello%2C%20I%20want%20to%20be%20notified%20when%20worldwide%20delivery%20starts" target="_blank" style="display:block;background:var(--leaf-green);color:white;padding:0.9rem;border-radius:100px;font-size:0.875rem;font-weight:500;text-decoration:none;margin-bottom:0.8rem;transition:filter 0.2s;" onmouseover="this.style.filter='brightness(1.15)'" onmouseout="this.style.filter='brightness(1)'">Notify Me When It Launches</a>
+    <button onclick="document.getElementById('popup-overlay').style.display='none'" style="background:transparent;border:none;font-size:0.82rem;color:var(--soft-brown);cursor:pointer;font-family:'DM Sans',sans-serif;font-weight:300;">Continue to site →</button>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content fade-in">
+    <span class="hero-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline;vertical-align:middle;margin-right:4px"><path d="M2 22 16 8"/><path d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94z"/><path d="M7.47 8.53 9 7l1.53 1.53a3.5 3.5 0 0 1 0 4.94L9 15l-1.53-1.53a3.5 3.5 0 0 1 0-4.94z"/><path d="M11.47 4.53 13 3l1.53 1.53a3.5 3.5 0 0 1 0 4.94L13 11l-1.53-1.53a3.5 3.5 0 0 1 0-4.94z"/><path d="M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4z"/></svg> 100% Authentic Nigerian Egbo</span>
+    <h1>Fresh <em>Egbo</em><br>For Those<br>Who Love to Cook</h1>
+    <p class="hero-desc">
+      Premium quality dried maize corn — hand-selected, freshly processed, and ready for your kitchen. The authentic taste of Yoruba tradition, delivered to you.
+    </p>
+    <div class="hero-buttons">
+      <a href="#order" class="btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M5.077 0C2.27 0 0 2.272 0 5.077c0 .894.237 1.756.657 2.508L.05 11.044c-.073.266.008.546.207.736.15.143.347.22.547.22.063 0 .126-.008.189-.024l3.55-.91C5.34 11.384 6.204 11.62 7.1 11.62c2.805 0 5.077-2.272 5.077-5.077C12.177 3.734 10.862 1.803 8.874.73 8.092.263 7.108 0 6.077 0H5.077z"/></svg>
+        Order on WhatsApp
+      </a>
+      <a href="#about" class="btn-secondary">Learn More</a>
+    </div>
+  </div>
+
+  <div class="hero-visual fade-in">
+    <div class="hero-circle">
+      <div class="hero-circle-inner">
+        <span class="hero-grain-emoji"><svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22 16 8"/><path d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94z"/><path d="M7.47 8.53 9 7l1.53 1.53a3.5 3.5 0 0 1 0 4.94L9 15l-1.53-1.53a3.5 3.5 0 0 1 0-4.94z"/><path d="M11.47 4.53 13 3l1.53 1.53a3.5 3.5 0 0 1 0 4.94L13 11l-1.53-1.53a3.5 3.5 0 0 1 0-4.94z"/><path d="M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4z"/></svg></span>
+        <span class="hero-circle-text">Yoruba<br>Heritage</span>
+        <p class="hero-circle-sub">Since generations</p>
+      </div>
+    </div>
+    <div class="floating-tag tag-1">
+      <span class="tag-label">Product</span>
+      Premium Dried Egbo
+    </div>
+    <div class="floating-tag tag-2">
+      <span class="tag-label">Availability</span>
+      Fresh Stock Daily
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stat-item">
+    <span class="stat-number">100%</span>
+    <span class="stat-label">Natural & Pure</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-number">3</span>
+    <span class="stat-label">Locations Available</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-number">Fresh</span>
+    <span class="stat-label">Stock Every Day</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-number">Fast</span>
+    <span class="stat-label">WhatsApp Ordering</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-grid">
+    <div class="fade-in">
+      <span class="section-badge">What is Egbo</span>
+      <h2 class="section-title">A Taste of<br><em style="font-family:'Cormorant Garamond',serif; font-style:italic; color:var(--corn-gold)">Yoruba Heritage</em></h2>
+      <div class="divider"></div>
+      <p class="section-desc">
+        Egbo is a beloved traditional Yoruba food made from dried maize corn. Popular across southwestern Nigeria — especially Ibadan and Lagos — it is the comfort food of generations, cooked with beans into a rich, satisfying meal.
+      </p>
+      <br>
+      <p class="section-desc">
+        We don't cook it — we source it fresh and sell it to home cooks who love preparing it the traditional way. Every batch is carefully selected for quality, cleanliness, and authentic texture.
+      </p>
+    </div>
+    <div class="about-visual fade-in">
+      <div class="about-card">
+        <svg class="about-card-icon" viewBox="0 0 24 24" fill="none" stroke="var(--corn-gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22 16 8"/><path d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94z"/><path d="M7.47 8.53 9 7l1.53 1.53a3.5 3.5 0 0 1 0 4.94L9 15l-1.53-1.53a3.5 3.5 0 0 1 0-4.94z"/><path d="M11.47 4.53 13 3l1.53 1.53a3.5 3.5 0 0 1 0 4.94L13 11l-1.53-1.53a3.5 3.5 0 0 1 0-4.94z"/><path d="M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4z"/></svg>
+        <div class="about-card-title">Dried Maize Corn</div>
+        <p class="about-card-text">Sourced from premium maize, dried and processed to perfect texture for traditional egbo preparation.</p>
+      </div>
+      <div class="about-card">
+        <svg class="about-card-icon" viewBox="0 0 24 24" fill="none" stroke="var(--cream)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3zm0 0v7"/></svg>
+        <div class="about-card-title">Cook it Your Way</div>
+        <p class="about-card-text" style="color:rgba(250,246,238,0.7)">Best cooked with beans (lamuluke) and seasoned to your taste. Serve your family with love.</p>
+      </div>
+      <div class="about-card" style="background:var(--leaf-green); color:white; grid-column: span 2;">
+        <svg class="about-card-icon" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+        <div class="about-card-title" style="color:white">Rich in Nutrients</div>
+        <p class="about-card-text" style="color:rgba(255,255,255,0.7)">Maize is packed with fibre, iron, B vitamins, phosphorus, and magnesium — wholesome nourishment for your whole family.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why">
+  <div style="max-width: 600px;">
+    <span class="section-badge">Why Choose Us</span>
+    <h2 class="section-title">Quality You Can<br>Taste and Trust</h2>
+    <p class="section-desc">We are not just sellers — we are custodians of a traditional food that deserves to be done right.</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-card fade-in">
+      <div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--corn-gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></div>
+      <div class="why-title">Carefully Selected</div>
+      <p class="why-text">Every batch is hand-checked for purity. No dirt, no bad corn — only the best quality egbo leaves our hands.</p>
+    </div>
+    <div class="why-card fade-in">
+      <div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--corn-gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg></div>
+      <div class="why-title">Freshly Processed</div>
+      <p class="why-text">Our egbo is freshly milled and processed. Not sitting in a warehouse — you get it fresh, the way it should be.</p>
+    </div>
+    <div class="why-card fade-in">
+      <div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--corn-gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.29 7 12 12 20.71 7"/><line x1="12" y1="22" x2="12" y2="12"/></svg></div>
+      <div class="why-title">Any Quantity</div>
+      <p class="why-text">Whether you need a small household portion or a large bulk order for your restaurant, we can supply you.</p>
+    </div>
+    <div class="why-card fade-in">
+      <div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--corn-gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></div>
+      <div class="why-title">Easy WhatsApp Order</div>
+      <p class="why-text">Just send us a message — tell us how much you want, confirm your location, and we'll sort out delivery or pickup.</p>
+    </div>
+    <div class="why-card fade-in">
+      <div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--corn-gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+      <div class="why-title">3 Locations</div>
+      <p class="why-text">Find us at our office, in the market, or reach us at home. We are always close and always available.</p>
+    </div>
+    <div class="why-card fade-in">
+      <div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--corn-gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></div>
+      <div class="why-title">Built with Love</div>
+      <p class="why-text">This is a family business with generations of experience. We treat every customer like a neighbour, not just a sale.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="pricing">
+  <div style="max-width: 600px;">
+    <span class="section-badge">Pricing</span>
+    <h2 class="section-title">Simple,<br>Honest Prices</h2>
+    <p class="section-desc">No hidden fees, no surprises. Choose your cup size and pay exactly what you see. Cup quantities will be confirmed when you order.</p>
+  </div>
+  <div class="five-grid">
+
+    <div class="price-card fade-in" style="padding:1.5rem;">
+      <div class="price-tier">Size 1</div>
+      <div class="price-name" style="font-size:1.2rem;">Taster</div>
+      <p class="price-desc" style="font-size:0.78rem;">Great for trying it out</p>
+      <div class="price-amount">
+        <span class="price-currency">₦</span>
+        <span class="price-number" style="font-size:2.2rem;">500</span>
+      </div>
+      <div class="price-unit">per cup</div>
+      <div class="price-divider"></div>
+      <ul class="price-includes">
+        <li>Fresh egbo corn</li>
+        <li>Cleaned & shelled</li>
+        <li>Ready to cook</li>
+      </ul>
+      <a href="https://wa.me/23480660889334?text=Hello%2C%20I%20want%20to%20order%20the%20%E2%82%A6500%20Taster%20cup%20of%20Egbo" class="price-btn" target="_blank" style="font-size:0.8rem;padding:0.7rem;">Order</a>
+    </div>
+
+    <div class="price-card fade-in" style="padding:1.5rem;">
+      <div class="price-tier">Size 2</div>
+      <div class="price-name" style="font-size:1.2rem;">Regular</div>
+      <p class="price-desc" style="font-size:0.78rem;">Perfect for one household</p>
+      <div class="price-amount">
+        <span class="price-currency">₦</span>
+        <span class="price-number" style="font-size:2.2rem;">1,000</span>
+      </div>
+      <div class="price-unit">per cup</div>
+      <div class="price-divider"></div>
+      <ul class="price-includes">
+        <li>Fresh egbo corn</li>
+        <li>Cleaned & shelled</li>
+        <li>Ready to cook</li>
+      </ul>
+      <a href="https://wa.me/23480660889334?text=Hello%2C%20I%20want%20to%20order%20the%20%E2%82%A61000%20Regular%20cup%20of%20Egbo" class="price-btn" target="_blank" style="font-size:0.8rem;padding:0.7rem;">Order</a>
+    </div>
+
+    <div class="price-card featured fade-in" style="padding:1.5rem;">
+      <div class="featured-badge">Most Popular</div>
+      <div class="price-tier">Size 3</div>
+      <div class="price-name" style="font-size:1.2rem;">Family</div>
+      <p class="price-desc" style="font-size:0.78rem;">Best for family cooking</p>
+      <div class="price-amount">
+        <span class="price-currency">₦</span>
+        <span class="price-number" style="font-size:2.2rem;">1,500</span>
+      </div>
+      <div class="price-unit">per cup</div>
+      <div class="price-divider"></div>
+      <ul class="price-includes">
+        <li>Fresh egbo corn</li>
+        <li>Cleaned & shelled</li>
+        <li>Ready to cook</li>
+      </ul>
+      <a href="https://wa.me/23480660889334?text=Hello%2C%20I%20want%20to%20order%20the%20%E2%82%A61500%20Family%20cup%20of%20Egbo" class="price-btn" target="_blank" style="font-size:0.8rem;padding:0.7rem;">Order</a>
+    </div>
+
+    <div class="price-card fade-in" style="padding:1.5rem;">
+      <div class="price-tier">Size 4</div>
+      <div class="price-name" style="font-size:1.2rem;">Large</div>
+      <p class="price-desc" style="font-size:0.78rem;">For bigger households</p>
+      <div class="price-amount">
+        <span class="price-currency">₦</span>
+        <span class="price-number" style="font-size:2.2rem;">2,000</span>
+      </div>
+      <div class="price-unit">per cup</div>
+      <div class="price-divider"></div>
+      <ul class="price-includes">
+        <li>Fresh egbo corn</li>
+        <li>Cleaned & shelled</li>
+        <li>Ready to cook</li>
+      </ul>
+      <a href="https://wa.me/23480660889334?text=Hello%2C%20I%20want%20to%20order%20the%20%E2%82%A62000%20Large%20cup%20of%20Egbo" class="price-btn" target="_blank" style="font-size:0.8rem;padding:0.7rem;">Order</a>
+    </div>
+
+    <div class="price-card fade-in" style="padding:1.5rem;">
+      <div class="price-tier">Size 5</div>
+      <div class="price-name" style="font-size:1.2rem;">Jumbo</div>
+      <p class="price-desc" style="font-size:0.78rem;">Maximum value, best deal</p>
+      <div class="price-amount">
+        <span class="price-currency">₦</span>
+        <span class="price-number" style="font-size:2.2rem;">2,500</span>
+      </div>
+      <div class="price-unit">per cup</div>
+      <div class="price-divider"></div>
+      <ul class="price-includes">
+        <li>Fresh egbo corn</li>
+        <li>Cleaned & shelled</li>
+        <li>Ready to cook</li>
+      </ul>
+      <a href="https://wa.me/23480660889334?text=Hello%2C%20I%20want%20to%20order%20the%20%E2%82%A62500%20Jumbo%20cup%20of%20Egbo" class="price-btn" target="_blank" style="font-size:0.8rem;padding:0.7rem;">Order</a>
+    </div>
+
+  </div>
+  <p class="pricing-note">All prices in Nigerian Naira (₦). Cup sizes will be confirmed on WhatsApp before you pay. No hidden charges.</p>
+</section>
+
+<!-- ORDER -->
+<section class="order" id="order">
+  <div class="order-grid">
+    <div>
+      <span class="section-badge">How to Order</span>
+      <h2 class="section-title" style="color:var(--cream)">Simple as<br>Sending a Message</h2>
+      <div class="order-steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <div>
+            <div class="step-title">Click the WhatsApp button</div>
+            <p class="step-text">Tap "Order on WhatsApp" — it opens a chat directly with us. No complicated forms.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div>
+            <div class="step-title">Tell us what you need</div>
+            <p class="step-text">Just say how much egbo you want — in kg or by portion. We'll give you the price immediately.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div>
+            <div class="step-title">Pick up or arrange delivery</div>
+            <p class="step-text">Come pick it up from any of our 3 locations, or we can arrange delivery for you within the area.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="order-cta-box fade-in">
+      <h3>Ready to Order?</h3>
+      <p>Message us right now — we respond fast and stock is always available.</p>
+      <!-- REPLACE the href below with your actual WhatsApp number in format: https://wa.me/234XXXXXXXXXX -->
+      <a href="https://wa.me/23480660889334?text=Hello%2C%20I%20want%20to%20order%20Egbo%20please" class="whatsapp-btn" target="_blank">
+        <svg class="whatsapp-icon" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.123 1.533 5.856L0 24l6.334-1.513A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/>
+        </svg>
+        Order on WhatsApp
+      </a>
+      <br>
+      <span class="order-note">We typically respond within minutes</span>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATIONS -->
+<section class="locations" id="location">
+  <span class="section-badge">Find Us</span>
+  <h2 class="section-title">We're Close to You</h2>
+  <p class="section-desc">Visit us at any of our locations — or just message us on WhatsApp and we'll sort out the rest.</p>
+  <div class="locations-grid">
+    <div class="location-card fade-in">
+      <svg class="location-icon" viewBox="0 0 24 24" fill="none" stroke="var(--corn-gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg>
+      <div class="location-name">Office Location</div>
+      <p class="location-address">Oke Alaafia Owode Ede,<br>Gbongan, Ibadan Road.<br>Mon – Sat: 8am – 6pm</p>
+    </div>
+    <div class="location-card fade-in">
+      <svg class="location-icon" viewBox="0 0 24 24" fill="none" stroke="var(--corn-gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      <div class="location-name">Physical Market</div>
+      <p class="location-address">Oke Alaafia Owode Ede,<br>Gbongan, Ibadan Road.<br>Mon – Sat: 7am – 5pm</p>
+    </div>
+    <div class="location-card fade-in">
+      <svg class="location-icon" viewBox="0 0 24 24" fill="none" stroke="var(--corn-gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <div class="location-name">Home Pickup</div>
+      <p class="location-address">Oke Alaafia Owode Ede,<br>Gbongan, Ibadan Road.<br>080660889334 / 090188866780</p>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEOS -->
+<section class="videos" id="videos">
+  <span class="section-badge">See It For Yourself</span>
+  <h2 class="section-title">From Our Hands<br><em style="font-style:italic;color:var(--corn-light)">To Your Kitchen</em></h2>
+  <p class="section-desc">Watch how our egbo is produced and learn exactly how to cook it the traditional Yoruba way.</p>
+  <div class="video-grid">
+    <div class="video-card fade-in">
+      <div class="video-placeholder">
+        <div class="play-btn">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="white"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+        </div>
+        <span class="video-upload-label">📹 Add your production environment video here<br><small style="opacity:0.6">Replace this placeholder with a YouTube/video embed</small></span>
+      </div>
+      <div class="video-info">
+        <div class="video-title">How Our Egbo Is Produced</div>
+        <p class="video-desc">A behind-the-scenes look at how we carefully select, clean and process every batch of egbo — so you know exactly what you're getting.</p>
+      </div>
+    </div>
+    <div class="video-card fade-in">
+      <div class="video-placeholder">
+        <div class="play-btn">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="white"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+        </div>
+        <span class="video-upload-label">📹 Add your cooking guide video here<br><small style="opacity:0.6">Replace this placeholder with a YouTube/video embed</small></span>
+      </div>
+      <div class="video-info">
+        <div class="video-title">How to Cook Egbo & Beans</div>
+        <p class="video-desc">A step-by-step guide to cooking authentic egbo and lamuluke (beans) — perfect for anyone cooking it for the first time or from abroad.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT PHOTOS -->
+<section class="photos" id="photos">
+  <span class="section-badge">Product Gallery</span>
+  <h2 class="section-title">Fresh Every Time</h2>
+  <p class="section-desc">See the quality of our egbo up close — clean, well-processed, and ready for your kitchen.</p>
+  <div class="photos-grid">
+    <div class="photo-slot fade-in">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--corn-gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+      <span class="photo-slot-text">Add main product photo</span>
+    </div>
+    <div class="photo-slot fade-in">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--corn-gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+      <span class="photo-slot-text">Add photo</span>
+    </div>
+    <div class="photo-slot fade-in">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--corn-gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+      <span class="photo-slot-text">Add photo</span>
+    </div>
+    <div class="photo-slot fade-in">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--corn-gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+      <span class="photo-slot-text">Add photo</span>
+    </div>
+    <div class="photo-slot fade-in">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--corn-gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+      <span class="photo-slot-text">Add photo</span>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div style="max-width:600px;">
+    <span class="section-badge">Customer Reviews</span>
+    <h2 class="section-title">What Our<br>Customers Say</h2>
+    <p class="section-desc">Real words from real people who order from us regularly.</p>
+  </div>
+  <div class="reviews-grid">
+    <div class="review-card fade-in">
+      <div class="review-stars">
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      </div>
+      <p class="review-text">"The quality is so consistent — every time I order, it's clean, fresh, and properly processed. My family loves it. Best egbo in town!"</p>
+      <div class="reviewer">
+        <div class="reviewer-avatar">AO</div>
+        <div>
+          <div class="reviewer-name">Adunola Okafor</div>
+          <div class="reviewer-location">Lagos, Nigeria</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card fade-in">
+      <div class="review-stars">
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      </div>
+      <p class="review-text">"I ordered the family pack and it was exactly what I expected — good quantity, well cleaned. Response on WhatsApp was super fast too!"</p>
+      <div class="reviewer">
+        <div class="reviewer-avatar">TB</div>
+        <div>
+          <div class="reviewer-name">Taiwo Bello</div>
+          <div class="reviewer-location">Ibadan, Nigeria</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card fade-in">
+      <div class="review-stars">
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      </div>
+      <p class="review-text">"I cook egbo every weekend for my children. This is the most reliable supplier I have found. Clean, affordable and always available."</p>
+      <div class="reviewer">
+        <div class="reviewer-avatar">FK</div>
+        <div>
+          <div class="reviewer-name">Folake Kehinde</div>
+          <div class="reviewer-location">Abuja, Nigeria</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p style="margin-top:2rem;font-size:0.82rem;color:var(--soft-brown);font-style:italic;font-weight:300;">* These are placeholder reviews. Replace with real customer testimonials as you collect them.</p>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div style="max-width:600px;">
+    <span class="section-badge">FAQ</span>
+    <h2 class="section-title">Common Questions,<br>Honest Answers</h2>
+    <p class="section-desc">Everything you need to know before placing your order.</p>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        How long does egbo last after purchase?
+        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="var(--corn-gold)" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+      </button>
+      <div class="faq-answer"><p>When stored in a cool, dry place in an airtight container, dried egbo can last several weeks. Avoid moisture and direct sunlight for best results.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        What quantity should I order for a family of 4?
+        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="var(--corn-gold)" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+      </button>
+      <div class="faq-answer"><p>For a family of 4, we recommend the Family Pack (₦1,500). It provides a generous portion that cooks into enough egbo and beans to feed the whole family comfortably.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        Do you deliver to my area?
+        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="var(--corn-gold)" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+      </button>
+      <div class="faq-answer"><p>We currently deliver locally. Send us a WhatsApp message with your location and we will let you know if delivery is available. Worldwide delivery is coming very soon!</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        Is the egbo already cleaned and shelled?
+        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="var(--corn-gold)" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+      </button>
+      <div class="faq-answer"><p>Yes! Every batch we sell is carefully cleaned and shelled. You just need to rinse it, add water and cook. No extra processing needed on your end.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        Can I place a bulk order for my restaurant or event?
+        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="var(--corn-gold)" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+      </button>
+      <div class="faq-answer"><p>Absolutely! We welcome bulk orders for restaurants, caterers, and events. WhatsApp us your quantity and we will give you our best bulk pricing and arrange delivery.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        How do I pay for my order?
+        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="var(--corn-gold)" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+      </button>
+      <div class="faq-answer"><p>Payment details will be shared via WhatsApp when you place your order. We accept bank transfer and cash on pickup. We confirm your order once payment is received.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/23480660889334?text=Hello%2C%20I%20want%20to%20order%20Egbo%20please" class="float-wa" target="_blank" title="Order on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.123 1.533 5.856L0 24l6.334-1.513A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+</a>
+
+<!-- OUR PROMISE -->
+<section style="background:var(--deep-brown);padding:4rem;">
+  <div style="text-align:center;margin-bottom:3rem;">
+    <span style="font-size:0.75rem;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--corn-light);display:block;margin-bottom:0.8rem;">Our Promise</span>
+    <h2 style="font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3vw,2.6rem);font-weight:600;color:var(--cream);line-height:1.2;"><em style="font-style:italic;color:var(--corn-light)">Pure Maize.</em> Pure Goodness. Pure You.</h2>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;max-width:900px;margin:0 auto;">
+    <div class="fade-in" style="text-align:center;padding:1.5rem;background:rgba(250,246,238,0.05);border:1px solid rgba(250,246,238,0.1);border-radius:18px;">
+      <div style="width:48px;height:48px;background:rgba(200,134,26,0.15);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--corn-light)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+      </div>
+      <div style="font-family:'Cormorant Garamond',serif;font-size:1rem;font-weight:600;color:var(--cream);margin-bottom:0.3rem;">Natural Ingredients</div>
+      <p style="font-size:0.78rem;color:rgba(250,246,238,0.5);font-weight:300;line-height:1.6;">100% pure maize — nothing added, nothing removed</p>
+    </div>
+    <div class="fade-in" style="text-align:center;padding:1.5rem;background:rgba(250,246,238,0.05);border:1px solid rgba(250,246,238,0.1);border-radius:18px;">
+      <div style="width:48px;height:48px;background:rgba(200,134,26,0.15);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--corn-light)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <div style="font-family:'Cormorant Garamond',serif;font-size:1rem;font-weight:600;color:var(--cream);margin-bottom:0.3rem;">Hygienically Packed</div>
+      <p style="font-size:0.78rem;color:rgba(250,246,238,0.5);font-weight:300;line-height:1.6;">Cleaned and packed with care for your safety</p>
+    </div>
+    <div class="fade-in" style="text-align:center;padding:1.5rem;background:rgba(250,246,238,0.05);border:1px solid rgba(250,246,238,0.1);border-radius:18px;">
+      <div style="width:48px;height:48px;background:rgba(200,134,26,0.15);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--corn-light)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+      </div>
+      <div style="font-family:'Cormorant Garamond',serif;font-size:1rem;font-weight:600;color:var(--cream);margin-bottom:0.3rem;">Good for the Family</div>
+      <p style="font-size:0.78rem;color:rgba(250,246,238,0.5);font-weight:300;line-height:1.6;">Wholesome maize goodness for a healthy you and your family</p>
+    </div>
+    <div class="fade-in" style="text-align:center;padding:1.5rem;background:rgba(250,246,238,0.05);border:1px solid rgba(250,246,238,0.1);border-radius:18px;">
+      <div style="width:48px;height:48px;background:rgba(200,134,26,0.15);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--corn-light)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      </div>
+      <div style="font-family:'Cormorant Garamond',serif;font-size:1rem;font-weight:600;color:var(--cream);margin-bottom:0.3rem;">Quality You Can Trust</div>
+      <p style="font-size:0.78rem;color:rgba(250,246,238,0.5);font-weight:300;line-height:1.6;">No preservatives. No additives. Just pure quality</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span class="footer-logo" style="font-size:1.3rem;">With God All Things Are Possible</span>
+  <p class="footer-tagline">Pure Maize. Pure Goodness. Pure You.</p>
+  <ul class="footer-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#videos">Videos</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#location">Find Us</a></li>
+  </ul>
+  <p class="footer-copy">© 2025 With God All Things Are Possible. All rights reserved. | Designed by BigJoshTech</p>
+</footer>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(el => {
+      if (el.isIntersecting) {
+        el.target.classList.add('visible');
+        observer.unobserve(el.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+  function toggleFaq(btn) {
+    const item = btn.parentElement;
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+
+  function toggleMenu() {
+    const menu = document.getElementById('mobile-menu');
+    const burger = document.getElementById('hamburger');
+    menu.classList.toggle('open');
+    burger.classList.toggle('active');
+    document.body.style.overflow = menu.classList.contains('open') ? 'hidden' : '';
+  }
+
+  function closeMenu() {
+    document.getElementById('mobile-menu').classList.remove('open');
+    document.getElementById('hamburger').classList.remove('active');
+    document.body.style.overflow = '';
+  }
+</script>
+</body>
+</html>

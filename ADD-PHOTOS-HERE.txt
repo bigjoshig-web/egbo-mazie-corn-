@@ -1,0 +1,10 @@
+Add your product photos to this folder.
+
+Recommended photo names:
+- hero.jpg         (main large product shot)
+- product-1.jpg    (close-up of grains)
+- product-2.jpg    (quantity/portion shot)
+- product-3.jpg    (packaging label)
+- product-4.jpg    (natural setting shot)
+
+After adding photos, update index.html photo slots as described in README.md
